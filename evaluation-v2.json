@@ -1,0 +1,88 @@
+{
+  "version": "2.0.0",
+  "scope": "stored forecast evaluation",
+  "evidence": "Historical stored forecasts versus actual next-step observations, not retraining or proof of generalization. Scenario outcomes are simulated under assumed elasticity; revenue uses volume \u00d7 tariff, not collected revenue or verified kWh.",
+  "rows": 412490,
+  "grids": 247,
+  "matched_pairs": 412243,
+  "skipped_time_gaps": 0,
+  "skipped_target_mismatch": 0,
+  "forecast": {
+    "mae_percentage_points": 0.6792197106810945,
+    "rmse_percentage_points": 1.5227917126967583
+  },
+  "persistence_baseline": {
+    "mae_percentage_points": 0.4718244292240075,
+    "rmse_percentage_points": 1.4981567937624873
+  },
+  "scenarios": [
+    {
+      "elasticity_assumption": 0.0,
+      "matched_timesteps": 412243,
+      "revenue_proxy_base": 248467533.093448,
+      "revenue_proxy_simulated": 239942050.6244142,
+      "revenue_proxy_change_pct": -3.4312259484732737,
+      "mean_utilization_base_pct": 28.903936455590767,
+      "mean_utilization_simulated_pct": 28.903936455590767,
+      "congestion_events_base": 4197,
+      "congestion_events_simulated": 4197,
+      "congestion_reduction_pct": -0.0,
+      "wait_proxy_base": 7580.127227209695,
+      "wait_proxy_simulated": 7580.127227209695,
+      "wait_proxy_reduction_pct": -0.0,
+      "discounted_timesteps": 243258,
+      "surge_timesteps": 3564
+    },
+    {
+      "elasticity_assumption": -0.2,
+      "matched_timesteps": 412243,
+      "revenue_proxy_base": 248467533.093448,
+      "revenue_proxy_simulated": 241180686.9568434,
+      "revenue_proxy_change_pct": -2.932715613135678,
+      "mean_utilization_base_pct": 28.903936455590767,
+      "mean_utilization_simulated_pct": 29.27905299881707,
+      "congestion_events_base": 4197,
+      "congestion_events_simulated": 3169,
+      "congestion_reduction_pct": 24.49368596616631,
+      "wait_proxy_base": 7580.127227209695,
+      "wait_proxy_simulated": 3448.507422402162,
+      "wait_proxy_reduction_pct": 54.50594272318586,
+      "discounted_timesteps": 243258,
+      "surge_timesteps": 3564
+    },
+    {
+      "elasticity_assumption": -0.4,
+      "matched_timesteps": 412243,
+      "revenue_proxy_base": 248467533.093448,
+      "revenue_proxy_simulated": 242419323.28923407,
+      "revenue_proxy_change_pct": -2.4342052778135908,
+      "mean_utilization_base_pct": 28.903936455590767,
+      "mean_utilization_simulated_pct": 29.654169542038073,
+      "congestion_events_base": 4197,
+      "congestion_events_simulated": 2460,
+      "congestion_reduction_pct": 41.386704789135095,
+      "wait_proxy_base": 7580.127227209695,
+      "wait_proxy_simulated": 1010.0,
+      "wait_proxy_reduction_pct": 86.67568538461342,
+      "discounted_timesteps": 243258,
+      "surge_timesteps": 3564
+    },
+    {
+      "elasticity_assumption": -0.8,
+      "matched_timesteps": 412243,
+      "revenue_proxy_base": 248467533.093448,
+      "revenue_proxy_simulated": 244896595.95353678,
+      "revenue_proxy_change_pct": -1.437184607362047,
+      "mean_utilization_base_pct": 28.903936455590767,
+      "mean_utilization_simulated_pct": 30.404402628487283,
+      "congestion_events_base": 4197,
+      "congestion_events_simulated": 1278,
+      "congestion_reduction_pct": 69.54967834167263,
+      "wait_proxy_base": 7580.127227209695,
+      "wait_proxy_simulated": 20.0,
+      "wait_proxy_reduction_pct": 99.73615218583393,
+      "discounted_timesteps": 243258,
+      "surge_timesteps": 3564
+    }
+  ]
+}
